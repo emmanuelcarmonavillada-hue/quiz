@@ -11,9 +11,7 @@ B. Un error que ocurre cuando el resultado no coincide con lo esperado, pero el 
 C. Un error de conexion a internet.  
 D. Un error exclusivo de CSS.
 
-Respuesta:
-
-
+Respuesta: A
 
 ### 2. Que herramienta del navegador permite revisar errores de JavaScript?
 
@@ -22,9 +20,7 @@ B. Consola.
 C. Marcadores.  
 D. Descargas.
 
-Respuesta:
-
-
+Respuesta: B
 
 ### 3. Que significa que `document.getElementById("btnEnviar")` devuelva `null`?
 
@@ -33,9 +29,7 @@ B. Que no existe un elemento con ese ID o no esta disponible en ese momento.
 C. Que JavaScript no permite botones.  
 D. Que el navegador no soporta HTML.
 
-Respuesta:
-
-
+Respuesta: B
 
 ### 4. Que hace `event.preventDefault()` en un formulario?
 
@@ -44,9 +38,7 @@ B. Borra todos los datos del navegador.
 C. Cierra la consola.  
 D. Cambia el color del formulario.
 
-Respuesta:
-
-
+Respuesta: A
 
 ### 5. Cual es una buena practica al depurar?
 
@@ -55,9 +47,7 @@ B. Ignorar los mensajes de consola.
 C. Corregir una cosa, probar y documentar.  
 D. Borrar todo el archivo.
 
-Respuesta:
-
-
+Respuesta: C
 
 ### 6. Que estructura permite tomar decisiones?
 
@@ -66,9 +56,7 @@ B. `table`.
 C. `body`.  
 D. `src`.
 
-Respuesta:
-
-
+Respuesta: A
 
 ### 7. Que estructura permite recorrer varios registros?
 
@@ -77,9 +65,7 @@ B. `alert`.
 C. `placeholder`.  
 D. `href`.
 
-Respuesta:
-
-
+Respuesta: A
 
 ### 8. Que problema puede causar este codigo?
 
@@ -93,9 +79,7 @@ B. Que el HTML se borre.
 C. Que el CSS no cargue.  
 D. Ningun problema posible.
 
-Respuesta:
-
-
+Respuesta: A
 
 ### 9. Que operador debe usarse para comparar igualdad estricta en JavaScript?
 
@@ -104,9 +88,7 @@ B. `==`
 C. `===`  
 D. `=>`
 
-Respuesta:
-
-
+Respuesta: C
 
 ### 10. Que error hay en este fragmento?
 
@@ -121,36 +103,26 @@ B. Falta una etiqueta HTML.
 C. Sobra la palabra edad.  
 D. No se puede usar `if`.
 
-Respuesta:
-
-
+Respuesta: A
 
 ## Preguntas abiertas
 
 ### 11. Explica con tus palabras que es depurar codigo.
 
-Respuesta:
-
-
+Respuesta: Depurar codigo es buscar los errores en el programa paso a paso y corregirlos usando la consola y pruebas
 
 ### 12. Cual es la diferencia entre un error de sintaxis y un error logico?
 
-Respuesta:
-
-
+Respuesta: El error de sintaxis aparece cuando el codigo esta mal escrito y el error logico ocurre cuando el codigo corre pero da resultados equivocados
 
 ### 13. Por que es importante documentar los errores encontrados?
 
-Respuesta:
-
-
+Respuesta: Es importante porque asi se entiende que paso y se evita repetir el mismo error en el futuro
 
 ### 14. Describe una prueba que realizaste para comprobar que el sistema funcionaba.
 
-Respuesta:
-
-
+Respuesta: Probe con un registro valido y revise que aparecia en la tabla y que el resumen actualizaba los contadores
 
 ### 15. Que relacion tiene el control de flujos con la validacion de formularios?
 
-Respuesta:
+Respuesta: El control de flujos decide si los datos son validos y muestra los mensajes o estados correctos segun cada caso
